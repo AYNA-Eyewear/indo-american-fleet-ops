@@ -1,0 +1,16 @@
+{
+  "name": "Indo American Fleet Ops",
+  "short_name": "Fleet Ops",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050712",
+  "theme_color": "#050712",
+  "description": "Premium mobile fleet operations app for Indo American LLC.",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='120' fill='%23050712'/%3E%3Ctext x='256' y='292' text-anchor='middle' font-size='132' font-family='Arial' font-weight='800' fill='%2376e7ff'%3EIA%3C/text%3E%3Cpath d='M118 356h276' stroke='%23ffd27a' stroke-width='22' stroke-linecap='round'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}
